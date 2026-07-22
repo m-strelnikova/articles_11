@@ -1,0 +1,44 @@
+.article {
+    background-color: rgb(215, 247, 255);
+    display: flex;
+    flex-direction: column;
+    padding-bottom: 15px;
+}
+
+.article_header {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    margin: 0;
+    padding: 10px;
+    background-color: rgb(23, 23, 78);
+}
+
+.back_btn {
+    min-width: fit-content;
+    text-decoration: none;
+    height: 100%;
+}
+
+h2 {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin: 6px auto;
+    color: aliceblue;
+    font-weight: 800;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif
+}
+
+.info {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    margin: 10px;
+    font-size: 0.8rem;
+}
+
+.art_text {
+    padding: 10px 20%;
+    line-height: 170%;
+}
